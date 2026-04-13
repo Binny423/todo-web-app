@@ -1,38 +1,35 @@
-# My First Project
+# Todo Web App
 
-This project is a simple todo list web app made for learning and practice.
+A beginner-friendly todo list web app built with HTML, CSS, and JavaScript.
 
-## What the app does
+## Features
 
-The app lets you add todo items, mark them as completed, delete them, and keep them saved in the browser using localStorage.
+- Add todo items
+- Press Enter to add a todo
+- Prevent empty input
+- Mark todos as completed
+- Delete todos
+- Filter todos by All / Active / Completed
+- Save todos with localStorage
 
-## Main features
-
-- Add new todo items
-- Mark todos as completed or undo them
-- Delete todo items
-- Filter todos by All, Active, and Completed
-- See how many todos are still incomplete
-- Save todos after refreshing the page
-
-## Technologies used
+## Technologies Used
 
 - HTML
 - CSS
-- Vanilla JavaScript
-- localStorage
+- JavaScript
 
-## How to run it
+## How to Run
 
-1. Open the project folder.
-2. Double-click `index.html`.
-3. The app will open in your web browser.
+1. Download or clone this repository
+2. Open `index.html` in your browser
 
-You can also open `index.html` with any browser manually.
+## Live Demo
 
-## Possible future improvements
+https://binny423.github.io/todo-web-app/
 
-- Add an edit button for changing a todo
-- Add a button to clear completed todos
-- Improve the design with icons or animations
-- Add due dates or categories
+## Future Improvements
+
+- Add remaining tasks counter
+- Add clear completed button
+- Support editing todo items
+- Add dark mode
